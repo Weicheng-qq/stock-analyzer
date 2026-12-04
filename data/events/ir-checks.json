@@ -4724,7 +4724,7 @@
   "kind": ""
  },
  "6269": {
-  "at": "2026-10-22T01:30:19.719Z",
+  "at": "2026-12-04T22:34:52.090Z",
   "market": "tw",
   "name": "台郡",
   "seen": "沒有文件",
@@ -5499,7 +5499,7 @@
   "kind": ""
  },
  "HAL": {
-  "at": "2026-10-25T00:59:27.596Z",
+  "at": "2026-12-04T22:36:30.361Z",
   "market": "us",
   "name": "HALLIBURTON COMPANY",
   "seen": "沒有文件",
@@ -5649,7 +5649,7 @@
   "kind": "transcript"
  },
  "BRO": {
-  "at": "2026-10-27T05:49:19.152Z",
+  "at": "2026-12-04T22:35:06.340Z",
   "market": "us",
   "name": "BROWN & BROWN, INC.",
   "seen": "沒有文件",
@@ -5663,7 +5663,7 @@
   "kind": "release"
  },
  "DG": {
-  "at": "2026-11-11T06:51:05.457Z",
+  "at": "2026-12-04T22:34:55.636Z",
   "market": "us",
   "name": "DOLLAR GENERAL CORP",
   "seen": "沒有文件",
@@ -5883,7 +5883,7 @@
   "kind": ""
  },
  "COO": {
-  "at": "2026-10-28T10:21:31.893Z",
+  "at": "2026-12-04T22:35:12.427Z",
   "market": "us",
   "name": "The Cooper Companies, Inc.",
   "seen": "沒有文件",
@@ -6346,7 +6346,7 @@
   "kind": ""
  },
  "ODFL": {
-  "at": "2026-11-18T20:39:35.810Z",
+  "at": "2026-12-04T22:37:27.233Z",
   "market": "us",
   "name": "OLD DOMINION FREIGHT LINE, INC.",
   "seen": "沒有文件",
@@ -6615,7 +6615,7 @@
   "kind": "presentation"
  },
  "HSY": {
-  "at": "2026-10-30T11:12:51.670Z",
+  "at": "2026-12-04T22:36:33.568Z",
   "market": "us",
   "name": "HERSHEY CO",
   "seen": "沒有文件",
@@ -6881,7 +6881,7 @@
   "kind": ""
  },
  "CTAS": {
-  "at": "2026-10-31T12:47:18.892Z",
+  "at": "2026-12-04T22:35:09.509Z",
   "market": "us",
   "name": "Cintas Corporation",
   "seen": "沒有文件",
@@ -6985,7 +6985,7 @@
   "kind": "transcript"
  },
  "IDXX": {
-  "at": "2026-11-03T07:31:12.382Z",
+  "at": "2026-12-04T22:36:36.899Z",
   "market": "us",
   "name": "IDEXX LABORATORIES INC /DE",
   "seen": "2026Q3",
@@ -7517,11 +7517,11 @@
   "kind": ""
  },
  "MCK": {
-  "at": "2026-11-05T08:06:41.170Z",
+  "at": "2026-12-04T22:37:24.146Z",
   "market": "us",
   "name": "McKESSON CORPORATION",
   "seen": "2027Q2",
-  "kind": "presentation"
+  "kind": "transcript"
  },
  "MSI": {
   "at": "2026-11-05T08:06:47.072Z",
@@ -7880,7 +7880,7 @@
   "kind": ""
  },
  "TEAM": {
-  "at": "2026-11-06T08:43:45.205Z",
+  "at": "2026-12-04T22:35:02.907Z",
   "market": "us",
   "name": "Atlassian Corporation",
   "seen": "沒有文件",
@@ -8025,7 +8025,7 @@
   "kind": "transcript"
  },
  "GPC": {
-  "at": "2026-11-10T05:25:38.929Z",
+  "at": "2026-12-04T22:36:27.418Z",
   "market": "us",
   "name": "GENUINE PARTS CO",
   "seen": "沒有文件",
@@ -8215,9 +8215,9 @@
   "kind": "presentation"
  },
  "BBY": {
-  "at": "2026-11-25T08:55:57.315Z",
+  "at": "2026-12-04T22:39:34.958Z",
   "market": "us",
-  "name": "Best Buy Co., Inc.",
+  "name": "BEST BUY CO., INC.",
   "seen": "2027Q3",
   "kind": "transcript",
   "done": "2027Q3",
@@ -8237,6 +8237,23 @@
   "name": "UiPath, Inc.",
   "done": "2027Q3",
   "kind": "transcript",
+  "pending": false,
+  "pendingSince": ""
+ },
+ "ULTA": {
+  "at": "2026-12-04T22:34:59.167Z",
+  "market": "us",
+  "name": "ULTA BEAUTY, INC.",
+  "seen": "2026Q3",
+  "kind": "presentation"
+ },
+ "KR": {
+  "at": "2026-12-04T22:37:13.797Z",
+  "market": "us",
+  "name": "KROGER CO",
+  "seen": "2026Q3",
+  "kind": "transcript",
+  "done": "2026Q3",
   "pending": false,
   "pendingSince": ""
  }
