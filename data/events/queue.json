@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-07T00:19:11.339Z",
+ "generatedAt": "2026-12-07T13:39:03.309Z",
  "lookbackDays": 3,
  "counts": {
-  "high": 1,
+  "high": 2,
   "medium": 0,
-  "low": 1980,
+  "low": 1979,
   "total": 1981
  },
  "queue": [
@@ -15,7 +15,17 @@
    "reasons": [
     "上櫃重大訊息：法說會/財報"
    ],
-   "eventDate": "1151205",
+   "eventDate": "1151206",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "4716",
+   "name": "大立",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151206",
    "priority": "HIGH"
   },
   {
@@ -8174,14 +8184,6 @@
    "market": "tw",
    "symbol": "4714",
    "name": "永捷",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "4716",
-   "name": "大立",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
