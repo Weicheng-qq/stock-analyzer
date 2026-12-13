@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-13T05:59:26.445Z",
+ "generatedAt": "2026-12-13T21:46:58.468Z",
  "lookbackDays": 3,
  "counts": {
-  "high": 18,
+  "high": 1,
   "medium": 0,
-  "low": 1964,
-  "total": 1982
+  "low": 1980,
+  "total": 1981
  },
  "queue": [
   {
@@ -15,177 +15,7 @@
    "reasons": [
     "上櫃重大訊息：法說會/財報"
    ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "8083",
-   "name": "瑞穎",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "6508",
-   "name": "惠光",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "6199",
-   "name": "天品",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "8068",
-   "name": "全達",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "2726",
-   "name": "雅茗-KY",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "8155",
-   "name": "博智",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "2230",
-   "name": "泰茂",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "7714",
-   "name": "創泓科技",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "7767",
-   "name": "仁大資訊",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "5864",
-   "name": "致和證",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "6725",
-   "name": "矽科宏晟",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "6482",
-   "name": "弘煜科",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "8272",
-   "name": "全景軟體",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "8048",
-   "name": "德勝",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "1781",
-   "name": "合世",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "5392",
-   "name": "能率",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "6804",
-   "name": "明係",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151211",
+   "eventDate": "1151212",
    "priority": "HIGH"
   },
   {
@@ -1830,6 +1660,14 @@
   },
   {
    "market": "tw",
+   "symbol": "1781",
+   "name": "合世",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "1783",
    "name": "和康生",
    "reason": "站上尚無此公司資料",
@@ -2488,6 +2326,14 @@
    "market": "tw",
    "symbol": "2228",
    "name": "劍麟",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "2230",
+   "name": "泰茂",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -4232,6 +4078,14 @@
    "market": "tw",
    "symbol": "2724",
    "name": "藝舍-KY",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "2726",
+   "name": "雅茗-KY",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -9542,6 +9396,14 @@
   },
   {
    "market": "tw",
+   "symbol": "5392",
+   "name": "能率",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "5398",
    "name": "慕康生醫",
    "reason": "站上尚無此公司資料",
@@ -10798,6 +10660,14 @@
   },
   {
    "market": "tw",
+   "symbol": "6199",
+   "name": "天品",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "6201",
    "name": "亞弘電",
    "reason": "站上尚無此公司資料",
@@ -11630,6 +11500,14 @@
   },
   {
    "market": "tw",
+   "symbol": "6482",
+   "name": "弘煜科",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "6485",
    "name": "點序",
    "reason": "站上尚無此公司資料",
@@ -11720,6 +11598,14 @@
    "market": "tw",
    "symbol": "6506",
    "name": "雙邦",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "6508",
+   "name": "惠光",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -12606,6 +12492,14 @@
   },
   {
    "market": "tw",
+   "symbol": "6725",
+   "name": "矽科宏晟",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "6727",
    "name": "亞泰金屬",
    "reason": "站上尚無此公司資料",
@@ -12888,6 +12782,14 @@
    "market": "tw",
    "symbol": "6803",
    "name": "崑鼎",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "6804",
+   "name": "明係",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -13758,6 +13660,14 @@
   },
   {
    "market": "tw",
+   "symbol": "7714",
+   "name": "創泓科技",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "7715",
    "name": "裕山",
    "reason": "站上尚無此公司資料",
@@ -13944,6 +13854,14 @@
    "market": "tw",
    "symbol": "7765",
    "name": "中華資安",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "7767",
+   "name": "仁大資訊",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -14406,6 +14324,14 @@
   },
   {
    "market": "tw",
+   "symbol": "8048",
+   "name": "德勝",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "8049",
    "name": "晶采",
    "reason": "站上尚無此公司資料",
@@ -14456,6 +14382,14 @@
    "market": "tw",
    "symbol": "8067",
    "name": "志旭",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "8068",
+   "name": "全達",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -14528,6 +14462,14 @@
    "market": "tw",
    "symbol": "8081",
    "name": "致新",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "8083",
+   "name": "瑞穎",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -14750,6 +14692,14 @@
   },
   {
    "market": "tw",
+   "symbol": "8155",
+   "name": "博智",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "8162",
    "name": "微矽電子-創",
    "reason": "站上尚無此公司資料",
@@ -14880,6 +14830,14 @@
    "market": "tw",
    "symbol": "8271",
    "name": "宇瞻",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "8272",
+   "name": "全景軟體",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
