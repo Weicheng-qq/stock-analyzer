@@ -1,13 +1,373 @@
 {
- "generatedAt": "2026-12-14T14:18:36.301Z",
+ "generatedAt": "2026-12-15T12:03:10.596Z",
  "lookbackDays": 3,
  "counts": {
-  "high": 1,
-  "medium": 0,
-  "low": 1980,
-  "total": 1981
+  "high": 74,
+  "medium": 340,
+  "low": 1907,
+  "total": 2321
  },
  "queue": [
+  {
+   "market": "tw",
+   "symbol": "1217",
+   "name": "愛之味",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2465",
+   "name": "麗臺",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6862",
+   "name": "三集瑞-KY",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2486",
+   "name": "一詮",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2912",
+   "name": "統一超",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "5534",
+   "name": "長虹",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "7711",
+   "name": "永擎",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6914",
+   "name": "阜爾運通",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "9938",
+   "name": "百和",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2474",
+   "name": "可成",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2233",
+   "name": "宇隆",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "5607",
+   "name": "遠雄港",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2462",
+   "name": "良得電",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "5880",
+   "name": "合庫金",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "4807",
+   "name": "日成-KY",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "7791",
+   "name": "皇家可口",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "8210",
+   "name": "勤誠",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "7835",
+   "name": "永悅健康-創",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3708",
+   "name": "上緯投控",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "8114",
+   "name": "振樺電",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2413",
+   "name": "環科",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2882",
+   "name": "國泰金",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3059",
+   "name": "華晶科",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "4164",
+   "name": "承業醫",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "8404",
+   "name": "百和興業-KY",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3058",
+   "name": "立德",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2704",
+   "name": "國賓",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2539",
+   "name": "櫻花建",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2887",
+   "name": "台新新光金",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6283",
+   "name": "淳安",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3711",
+   "name": "日月光投控",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3494",
+   "name": "誠研",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "4137",
+   "name": "麗豐-KY",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2883",
+   "name": "凱基金",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6472",
+   "name": "保瑞",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6776",
+   "name": "展碁國際",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
   {
    "market": "tw",
    "symbol": "6870",
@@ -15,8 +375,3787 @@
    "reasons": [
     "上櫃重大訊息：法說會/財報"
    ],
-   "eventDate": "1151213",
+   "eventDate": "1151214",
    "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "4506",
+   "name": "崇友",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6492",
+   "name": "生華科",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6568",
+   "name": "宏觀",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "4728",
+   "name": "雙美",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "5475",
+   "name": "德宏",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3438",
+   "name": "類比科",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3362",
+   "name": "先進光",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "4419",
+   "name": "皇家美食",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6150",
+   "name": "撼訊",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3687",
+   "name": "歐買尬",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6512",
+   "name": "啟發電",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6763",
+   "name": "綠界科技*",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3508",
+   "name": "位速",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "8938",
+   "name": "明安",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3064",
+   "name": "泰偉",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "8291",
+   "name": "尚茂",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3322",
+   "name": "建舜電",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "7734",
+   "name": "印能科技",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3213",
+   "name": "茂訊",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "5211",
+   "name": "蒙恬",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "4726",
+   "name": "永昕",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "8074",
+   "name": "鉅橡",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3093",
+   "name": "港建*",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2067",
+   "name": "嘉鋼",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "1569",
+   "name": "濱川",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "5603",
+   "name": "陸海",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "4568",
+   "name": "科際精密",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6560",
+   "name": "欣普羅",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3118",
+   "name": "進階",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "1796",
+   "name": "金穎生技",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3523",
+   "name": "迎輝",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "8472",
+   "name": "納維康",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "8067",
+   "name": "志旭",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "8272",
+   "name": "全景軟體",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "4128",
+   "name": "中天",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "4741",
+   "name": "泓瀚",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "8087",
+   "name": "麗升能源",
+   "reasons": [
+    "上櫃重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151214",
+   "priority": "HIGH"
+  },
+  {
+   "market": "us",
+   "symbol": "EMBC",
+   "forms": [
+    "10-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ESOA",
+   "forms": [
+    "10-K",
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GENC",
+   "forms": [
+    "10-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HPE-PC",
+   "forms": [
+    "10-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RICK",
+   "forms": [
+    "10-K",
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RAC-WT",
+   "forms": [
+    "10-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AAME",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BHAIR",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BIOM",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PLAY",
+   "forms": [
+    "10-Q",
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GDLG",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IMMR",
+   "forms": [
+    "10-Q",
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "KMTS",
+   "forms": [
+    "10-Q",
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MSB",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NPLY",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PURE",
+   "forms": [
+    "10-Q",
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "QRED-RI",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RFL",
+   "forms": [
+    "10-Q",
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SCIP",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CIIT",
+   "forms": [
+    "10-Q",
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "USAU",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "VNYR",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "VNOV",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ZDGE",
+   "forms": [
+    "10-Q",
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "JEM",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AEFC",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HKD",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AMTD",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AAPG",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AACG",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AHNRF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AAVXF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ADAG",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AHG",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BBVXF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BSAC",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BSBR",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BNTX",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BDRX",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BTAFF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CNEY",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CCEP",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CRESY",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CDLR",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CANF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CAN",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SXTC",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CLVLF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CNL",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RDY",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ESLT",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ERIXF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ELLO",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "EVAX",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "EVGN",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FRSPF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AFRIW",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FNUC",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GILT",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GFS",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GDHG",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GOTU",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TGE-WT",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GPRK",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GCDTF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AVAL",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HBCYF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HLNCF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "INLF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "INEO",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IRS",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IMRN",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IBG",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ISOU",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "JL",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BEKE",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "KNOP",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LTM",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LPL",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LOBO",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GLPGF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LEGN",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LGHL",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LOMA",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MTLS",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MEOBF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MAAS",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BMA",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MEGL",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MTEKW",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MGIH",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HYFT",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NAK",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NIVFW",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NXATW",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NCNA",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ORISF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ORXCF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "OGC",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PN",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PRFX",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PUKPF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PBMWW",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PRZO",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BYAH",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PERI",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "QTEX",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "QNTM",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RGNT",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RKLIF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RTNTF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RTPPF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RYLBF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RZAI",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SAIHW",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SVM",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SNNUF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SANG",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SCZM",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SPRC",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SNEJF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TATT",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "VIV",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "THCH",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TIMB",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TRNTF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "UMC",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "VSOGF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "WBX",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "WRN",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "XNDU",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "YTRA",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ZIM",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ZBAO",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ZHIHF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FLWS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ARKB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ACCH",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AFL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AIRI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AIN",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ALTG-PA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AMCI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AVD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ANAB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ANIP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ARKR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ARWR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ASCRF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AVHHL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AASP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AGTX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ANNAW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "APLD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "APVO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ARHS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ATH-PE",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ATLCZ",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AVBC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AXM",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BMNP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BNKK",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BCSF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BKR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BARK",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BSEM",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BIII-UN",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BHR-PD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BHFAP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BTLN",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CAPR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CENX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CHGG",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CPK",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CMPR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CTY",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CIVB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CME",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "KO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CYH",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CRIS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CABA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CNNE",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CFOR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CAPS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "COR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CCS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CHRN",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NET",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "COSO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "COCP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CNTM",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CRMD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CRWV",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CRVS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CRSF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CGEM",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CURLF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DAKT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DRI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DFUKF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FANG",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DNTH",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DASH",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "EBRCZ",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ELUT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "EQIX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ELMD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ELMT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ELRYW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "EDVA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ESYN",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ENSC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ENVB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ERAS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GOAI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "XLABW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "XPRO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "EYPT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FFAI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BUSEP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FHB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FLEX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FRD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FTEK",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FBLG",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FBLLU",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FOSL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GOTV",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FVNNR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GAME",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GAMG",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GNL-PD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GHI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DINO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HNI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NCIQ",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "INDB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ITG",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IZEA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IPWR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IMXI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IVR-PC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "JNJ",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "KMPB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "KYNB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "KVYO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "KNF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LNC-PD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LPBBU",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LFVN",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LIVN",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LMRI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MGRX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MZTI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MAYS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MDU",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MED",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MTD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MGNO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MSS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MGAM",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MBRX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MSAIW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NAII",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NEN",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NWSLL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NMPAR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NMAD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NARA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NHP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NOMA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NVCR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "OSS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ORCL-PD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "OBT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ORKA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "OTTR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "OVV",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PZZA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PLUG",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PSIX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PLPC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PCMC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PM",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PLNH",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PRLD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "QCRH",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "REGCO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RIGL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "REKR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RLAY",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DRDBW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SMHI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SIEB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SGI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SBSI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SPWH",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SRBK",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SWK",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "STLD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "STEM",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SNPS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SNUS-PH",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SRRK",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SEER",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SNNF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SLXNW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SMIO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "STRRP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "STRD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LRN",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SATA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SUPA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "WULF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TRTX-PC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TCBK",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TRT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TLWR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FTI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TPST",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TNXP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TSQ",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TLSIW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DJTWW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "OLED",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "URSB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "USAR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "VBIO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "VREOF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SPCE",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HOWL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "WHLRL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SAFX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "YHGJ",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CNET",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ZUMZ",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AUID",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BYNOW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261214",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
   },
   {
    "market": "tw",
@@ -118,14 +4257,6 @@
    "market": "tw",
    "symbol": "1216",
    "name": "統一",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "1217",
-   "name": "愛之味",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -1156,14 +5287,6 @@
   },
   {
    "market": "tw",
-   "symbol": "1569",
-   "name": "濱川",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "1570",
    "name": "力肯",
    "reason": "站上尚無此公司資料",
@@ -1724,14 +5847,6 @@
   },
   {
    "market": "tw",
-   "symbol": "1796",
-   "name": "金穎生技",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "1799",
    "name": "易威",
    "reason": "站上尚無此公司資料",
@@ -2132,14 +6247,6 @@
   },
   {
    "market": "tw",
-   "symbol": "2067",
-   "name": "嘉鋼",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "2069",
    "name": "運錩",
    "reason": "站上尚無此公司資料",
@@ -2342,14 +6449,6 @@
    "market": "tw",
    "symbol": "2231",
    "name": "為升",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "2233",
-   "name": "宇隆",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -3020,14 +7119,6 @@
   },
   {
    "market": "tw",
-   "symbol": "2413",
-   "name": "環科",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "2414",
    "name": "精技",
    "reason": "站上尚無此公司資料",
@@ -3316,24 +7407,8 @@
   },
   {
    "market": "tw",
-   "symbol": "2462",
-   "name": "良得電",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "2464",
    "name": "盟立",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "2465",
-   "name": "麗臺",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -3374,14 +7449,6 @@
    "market": "tw",
    "symbol": "2472",
    "name": "立隆電",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "2474",
-   "name": "可成",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -3454,14 +7521,6 @@
    "market": "tw",
    "symbol": "2485",
    "name": "兆赫",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "2486",
-   "name": "一詮",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -3686,14 +7745,6 @@
    "market": "tw",
    "symbol": "2538",
    "name": "基泰",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "2539",
-   "name": "櫻花建",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -3998,14 +8049,6 @@
    "market": "tw",
    "symbol": "2702",
    "name": "華園",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "2704",
-   "name": "國賓",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -4364,22 +8407,6 @@
   },
   {
    "market": "tw",
-   "symbol": "2882",
-   "name": "國泰金",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "2883",
-   "name": "凱基金",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "2884",
    "name": "玉山金",
    "reason": "站上尚無此公司資料",
@@ -4398,14 +8425,6 @@
    "market": "tw",
    "symbol": "2886",
    "name": "兆豐金",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "2887",
-   "name": "台新新光金",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -4510,14 +8529,6 @@
    "market": "tw",
    "symbol": "2911",
    "name": "麗嬰房",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "2912",
-   "name": "統一超",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -5044,22 +9055,6 @@
   },
   {
    "market": "tw",
-   "symbol": "3058",
-   "name": "立德",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "3059",
-   "name": "華晶科",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "3060",
    "name": "銘異",
    "reason": "站上尚無此公司資料",
@@ -5070,14 +9065,6 @@
    "market": "tw",
    "symbol": "3062",
    "name": "建漢",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "3064",
-   "name": "泰偉",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -5180,14 +9167,6 @@
   },
   {
    "market": "tw",
-   "symbol": "3093",
-   "name": "港建*",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "3094",
    "name": "聯傑",
    "reason": "站上尚無此公司資料",
@@ -5222,14 +9201,6 @@
    "market": "tw",
    "symbol": "3115",
    "name": "富榮綱",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "3118",
-   "name": "進階",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -5462,14 +9433,6 @@
    "market": "tw",
    "symbol": "3211",
    "name": "順達",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "3213",
-   "name": "茂訊",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -5828,14 +9791,6 @@
   },
   {
    "market": "tw",
-   "symbol": "3322",
-   "name": "建舜電",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "3323",
    "name": "加百裕",
    "reason": "站上尚無此公司資料",
@@ -5926,14 +9881,6 @@
    "market": "tw",
    "symbol": "3360",
    "name": "尚立",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "3362",
-   "name": "先進光",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -6084,14 +10031,6 @@
   },
   {
    "market": "tw",
-   "symbol": "3438",
-   "name": "類比科",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "3441",
    "name": "聯一光電",
    "reason": "站上尚無此公司資料",
@@ -6236,14 +10175,6 @@
   },
   {
    "market": "tw",
-   "symbol": "3494",
-   "name": "誠研",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "3498",
    "name": "陽程",
    "reason": "站上尚無此公司資料",
@@ -6270,14 +10201,6 @@
    "market": "tw",
    "symbol": "3504",
    "name": "揚明光",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "3508",
-   "name": "位速",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -6342,14 +10265,6 @@
    "market": "tw",
    "symbol": "3522",
    "name": "御嵿",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "3523",
-   "name": "迎輝",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -6940,14 +10855,6 @@
   },
   {
    "market": "tw",
-   "symbol": "3687",
-   "name": "歐買尬",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "3689",
    "name": "湧德",
    "reason": "站上尚無此公司資料",
@@ -7036,14 +10943,6 @@
   },
   {
    "market": "tw",
-   "symbol": "3708",
-   "name": "上緯投控",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "3709",
    "name": "鑫聯大投控",
    "reason": "站上尚無此公司資料",
@@ -7054,14 +10953,6 @@
    "market": "tw",
    "symbol": "3710",
    "name": "連展投控",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "3711",
-   "name": "日月光投控",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -7260,14 +11151,6 @@
   },
   {
    "market": "tw",
-   "symbol": "4128",
-   "name": "中天",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "4129",
    "name": "聯合",
    "reason": "站上尚無此公司資料",
@@ -7286,14 +11169,6 @@
    "market": "tw",
    "symbol": "4133",
    "name": "亞諾法",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "4137",
-   "name": "麗豐-KY",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -7398,14 +11273,6 @@
    "market": "tw",
    "symbol": "4163",
    "name": "鐿鈦",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "4164",
-   "name": "承業醫",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -7636,14 +11503,6 @@
   },
   {
    "market": "tw",
-   "symbol": "4419",
-   "name": "皇家美食",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "4420",
    "name": "光明",
    "reason": "站上尚無此公司資料",
@@ -7734,14 +11593,6 @@
    "market": "tw",
    "symbol": "4503",
    "name": "金雨",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "4506",
-   "name": "崇友",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -8020,14 +11871,6 @@
   },
   {
    "market": "tw",
-   "symbol": "4568",
-   "name": "科際精密",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "4569",
    "name": "六方科-KY",
    "reason": "站上尚無此公司資料",
@@ -8212,22 +12055,6 @@
   },
   {
    "market": "tw",
-   "symbol": "4726",
-   "name": "永昕",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "4728",
-   "name": "雙美",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "4729",
    "name": "熒茂",
    "reason": "站上尚無此公司資料",
@@ -8262,14 +12089,6 @@
    "market": "tw",
    "symbol": "4739",
    "name": "康普",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "4741",
-   "name": "泓瀚",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -8422,14 +12241,6 @@
    "market": "tw",
    "symbol": "4806",
    "name": "桂田文創",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "4807",
-   "name": "日成-KY",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -8934,14 +12745,6 @@
    "market": "tw",
    "symbol": "5210",
    "name": "寶碩",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "5211",
-   "name": "蒙恬",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -9572,14 +13375,6 @@
   },
   {
    "market": "tw",
-   "symbol": "5475",
-   "name": "德宏",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "5478",
    "name": "智冠",
    "reason": "站上尚無此公司資料",
@@ -9788,14 +13583,6 @@
   },
   {
    "market": "tw",
-   "symbol": "5534",
-   "name": "長虹",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "5536",
    "name": "聖暉*",
    "reason": "站上尚無此公司資料",
@@ -9852,24 +13639,8 @@
   },
   {
    "market": "tw",
-   "symbol": "5603",
-   "name": "陸海",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "5604",
    "name": "中連",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "5607",
-   "name": "遠雄港",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -9942,14 +13713,6 @@
    "market": "tw",
    "symbol": "5878",
    "name": "台名",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "5880",
-   "name": "合庫金",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -10318,14 +14081,6 @@
    "market": "tw",
    "symbol": "6148",
    "name": "驊宏資",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "6150",
-   "name": "撼訊",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -11172,14 +14927,6 @@
   },
   {
    "market": "tw",
-   "symbol": "6283",
-   "name": "淳安",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "6284",
    "name": "佳邦",
    "reason": "站上尚無此公司資料",
@@ -11476,14 +15223,6 @@
   },
   {
    "market": "tw",
-   "symbol": "6472",
-   "name": "保瑞",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "6474",
    "name": "維夫拉克控股",
    "reason": "站上尚無此公司資料",
@@ -11534,14 +15273,6 @@
    "market": "tw",
    "symbol": "6491",
    "name": "晶碩",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "6492",
-   "name": "生華科",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -11622,14 +15353,6 @@
    "market": "tw",
    "symbol": "6510",
    "name": "精測",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "6512",
-   "name": "啟發電",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -11820,24 +15543,8 @@
   },
   {
    "market": "tw",
-   "symbol": "6560",
-   "name": "欣普羅",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "6561",
    "name": "是方",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "6568",
-   "name": "宏觀",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -12644,14 +16351,6 @@
   },
   {
    "market": "tw",
-   "symbol": "6763",
-   "name": "綠界科技*",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "6767",
    "name": "台微醫",
    "reason": "站上尚無此公司資料",
@@ -12678,14 +16377,6 @@
    "market": "tw",
    "symbol": "6771",
    "name": "平和環保-創",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "6776",
-   "name": "展碁國際",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -12972,14 +16663,6 @@
   },
   {
    "market": "tw",
-   "symbol": "6862",
-   "name": "三集瑞-KY",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "6863",
    "name": "永道-KY",
    "reason": "站上尚無此公司資料",
@@ -13190,14 +16873,6 @@
    "market": "tw",
    "symbol": "6913",
    "name": "鴻呈",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "6914",
-   "name": "阜爾運通",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -13636,14 +17311,6 @@
   },
   {
    "market": "tw",
-   "symbol": "7711",
-   "name": "永擎",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "7712",
    "name": "博盛半導體",
    "reason": "站上尚無此公司資料",
@@ -13742,14 +17409,6 @@
    "market": "tw",
    "symbol": "7732",
    "name": "金興精密",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "7734",
-   "name": "印能科技",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -13940,14 +17599,6 @@
   },
   {
    "market": "tw",
-   "symbol": "7791",
-   "name": "皇家可口",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "7792",
    "name": "安葆",
    "reason": "站上尚無此公司資料",
@@ -14102,14 +17753,6 @@
    "market": "tw",
    "symbol": "7828",
    "name": "創新服務",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "7835",
-   "name": "永悅健康-創",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -14380,14 +18023,6 @@
   },
   {
    "market": "tw",
-   "symbol": "8067",
-   "name": "志旭",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "8068",
    "name": "全達",
    "reason": "站上尚無此公司資料",
@@ -14422,14 +18057,6 @@
    "market": "tw",
    "symbol": "8072",
    "name": "陞泰",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "8074",
-   "name": "鉅橡",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -14494,14 +18121,6 @@
    "market": "tw",
    "symbol": "8086",
    "name": "宏捷科",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "8087",
-   "name": "麗升能源",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -14652,14 +18271,6 @@
   },
   {
    "market": "tw",
-   "symbol": "8114",
-   "name": "振樺電",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "8121",
    "name": "越峰",
    "reason": "站上尚無此公司資料",
@@ -14748,14 +18359,6 @@
   },
   {
    "market": "tw",
-   "symbol": "8210",
-   "name": "勤誠",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "8213",
    "name": "志超",
    "reason": "站上尚無此公司資料",
@@ -14836,14 +18439,6 @@
   },
   {
    "market": "tw",
-   "symbol": "8272",
-   "name": "全景軟體",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "8277",
    "name": "商丞",
    "reason": "站上尚無此公司資料",
@@ -14870,14 +18465,6 @@
    "market": "tw",
    "symbol": "8289",
    "name": "泰藝",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "8291",
-   "name": "尚茂",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -14974,14 +18561,6 @@
    "market": "tw",
    "symbol": "8403",
    "name": "盛弘",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "8404",
-   "name": "百和興業-KY",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -15236,14 +18815,6 @@
   },
   {
    "market": "tw",
-   "symbol": "8472",
-   "name": "納維康",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "8473",
    "name": "山林水",
    "reason": "站上尚無此公司資料",
@@ -15470,14 +19041,6 @@
    "market": "tw",
    "symbol": "8937",
    "name": "合騏*",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "8938",
-   "name": "明安",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -15726,14 +19289,6 @@
    "market": "tw",
    "symbol": "9937",
    "name": "全國",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "9938",
-   "name": "百和",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"

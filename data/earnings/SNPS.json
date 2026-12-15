@@ -1,0 +1,48 @@
+{
+ "symbol": "SNPS",
+ "market": "us",
+ "name": "SYNOPSYS INC",
+ "quarter": "2026 Q3（2026-05-01～2026-07-31）",
+ "quarterTag": "2026Q3",
+ "source": "SEC EDGAR XBRL 官方申報資料",
+ "official": {
+  "market": "us",
+  "name": "SYNOPSYS INC",
+  "currency": "億美元",
+  "periodStart": "2026-05-01",
+  "periodEnd": "2026-07-31",
+  "year": 2026,
+  "season": "Q3",
+  "form": "10-Q",
+  "營業收入": "24.77",
+  "營業毛利": "17.97",
+  "營業利益": "3.57",
+  "本期淨利": "5.46",
+  "每股盈餘": 2.84,
+  "營運現金流": null,
+  "資本支出": null,
+  "自由現金流": null
+ },
+ "pressRelease": {
+  "filedAt": "2026-12-08",
+  "form": "8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm"
+ },
+ "docKind": "",
+ "savedAt": "2026-12-15T12:07:24.675Z",
+ "result": {
+  "revenue": "營業收入為 24.77 億美元。",
+  "eps": "每股盈餘（EPS）為 2.84 美元。",
+  "margins": "營業毛利為 17.97 億美元，毛利率達 72.5%。營業利益為 3.57 億美元，營業利益率為 14.4%，本期淨利為 5.46 億美元，淨利率達 22.0%。",
+  "fcf": "未提供",
+  "capex": "未提供",
+  "guidance": "公司預期第一季營收中位數為 28.50 億美元（年增約 18%），全年度營收中位數預期為 111.50 億美元。",
+  "outlook": "公司在營收及獲利表現上維持穩定規模，本期淨利率達 22.0%，顯示出一定的盈利能力。整體營運數據顯示其業務規模與獲利能力並存，維持正常的財務運作。",
+  "highlights": "• 營業毛利達到 17.97 億美元，毛利率維持在 72.5% 的高水準。<br>• 本期淨利為 5.46 億美元，淨利率達 22.0%。<br>• 每股盈餘（EPS）為 2.84 美元。",
+  "concerns": "• 營業利益率為 14.4%，與毛利率（72.5%）相比顯示營運費用佔比較高。<br>• 部分現金流相關指標未於官方資料中提供。",
+  "risks": "• 營業利益率（14.4%）與毛利率（72.5%）存在顯著差距，需留意營業費用的控制狀況。<br>• 營運現金流與資本支出數據未提供，無法直接評估自由現金流的健康程度。",
+  "keyPoints": "• 本期營業收入為 24.77 億美元，營業毛利達 17.97 億美元（毛利率 72.5%）。<br>• 本期淨利為 5.46 億美元，淨利率為 22.0%，每股盈餘（EPS）為 2.84 美元。<br>• 營業利益為 3.57 億美元，營業利益率為 14.4%。",
+  "guidanceOfficial": "Expecting a strong first quarter with revenue of 28.5 億美元 at the midpoint, up approximately 18% year-over-year (YoY); expecting fiscal year 2027 revenue of 111.5 億美元 at the midpoint, consistent with guidance provided at Investor Day.",
+  "segments": "• Design Automation - Revenue (Three Months Ended October 31, 2026): 20.89 億美元 (80.0% of Total), (Twelve Months Ended October 31, 2026): 79.16 億美元 (81.0% of Total)<br>• Design IP - Revenue (Three Months Ended October 31, 2026): 5.23 億美元 (20.0% of Total), (Twelve Months Ended October 31, 2026): 18.58 億美元 (19.0% of Total)"
+ }
+}
