@@ -1973,7 +1973,7 @@
   "kind": ""
  },
  "2357": {
-  "at": "2026-11-24T02:24:45.341Z",
+  "at": "2026-12-16T17:21:08.765Z",
   "market": "tw",
   "name": "華碩",
   "seen": "沒有文件",
@@ -2085,7 +2085,7 @@
   "kind": ""
  },
  "2380": {
-  "at": "2026-10-23T01:24:05.086Z",
+  "at": "2026-12-16T17:21:34.088Z",
   "market": "tw",
   "name": "虹光",
   "seen": "沒有文件",
@@ -2484,7 +2484,7 @@
   "kind": ""
  },
  "2465": {
-  "at": "2026-12-04T14:59:04.419Z",
+  "at": "2026-12-16T17:21:21.520Z",
   "market": "tw",
   "name": "麗臺",
   "seen": "沒有文件",
@@ -3597,7 +3597,7 @@
   "kind": ""
  },
  "3042": {
-  "at": "2026-11-20T02:29:37.603Z",
+  "at": "2026-12-16T17:21:14.590Z",
   "market": "tw",
   "name": "晶技",
   "seen": "沒有文件",
@@ -3989,7 +3989,7 @@
   "kind": ""
  },
  "3363": {
-  "at": "2026-11-25T08:51:15.697Z",
+  "at": "2026-12-16T17:21:28.566Z",
   "market": "tw",
   "name": "上詮",
   "seen": "沒有文件",
@@ -4738,7 +4738,7 @@
   "kind": ""
  },
  "6274": {
-  "at": "2026-11-10T15:04:24.611Z",
+  "at": "2026-12-16T17:21:09.044Z",
   "market": "tw",
   "name": "台燿",
   "seen": "沒有文件",
@@ -5069,7 +5069,7 @@
   "seen": "2026Q3"
  },
  "RKLB": {
-  "at": "2026-11-10T04:18:49.592Z",
+  "at": "2026-12-16T17:20:55.109Z",
   "market": "us",
   "name": "ROCKET LAB CORP",
   "seen": "沒有文件",
@@ -5485,7 +5485,7 @@
   "kind": "release"
  },
  "SLB": {
-  "at": "2026-10-29T10:42:58.842Z",
+  "at": "2026-12-16T17:20:58.870Z",
   "market": "us",
   "name": "SLB LIMITED/NV",
   "seen": "沒有文件",
@@ -5534,11 +5534,14 @@
   "kind": ""
  },
  "NDSN": {
-  "at": "2026-10-25T00:59:53.767Z",
+  "at": "2026-12-16T17:22:28.536Z",
   "market": "us",
   "name": "NORDSON CORPORATION",
-  "seen": "2026Q3",
-  "kind": "presentation"
+  "seen": "2026Q4",
+  "kind": "presentation",
+  "done": "2026Q4",
+  "pending": true,
+  "pendingSince": "2026-12-16T17:22:28.536Z"
  },
  "SPGI": {
   "at": "2026-11-18T20:39:43.893Z",
@@ -5597,13 +5600,13 @@
   "kind": ""
  },
  "NUE": {
-  "at": "2026-12-07T13:43:05.821Z",
+  "at": "2026-12-16T17:22:40.721Z",
   "market": "us",
   "name": "NUCOR CORPORATION",
   "seen": "2026Q3",
   "kind": "presentation",
   "done": "2026Q3",
-  "pending": true,
+  "pending": false,
   "pendingSince": "2026-10-27T05:21:18.969Z"
  },
  "PFG": {
@@ -6545,7 +6548,7 @@
   "kind": "transcript"
  },
  "CTSH": {
-  "at": "2026-10-30T10:41:55.155Z",
+  "at": "2026-12-16T17:21:43.818Z",
   "market": "us",
   "name": "COGNIZANT TECHNOLOGY SOLUTIONS CORPORATION",
   "seen": "2026Q3",
@@ -7430,7 +7433,7 @@
   "kind": ""
  },
  "KHC": {
-  "at": "2026-11-13T11:12:37.735Z",
+  "at": "2026-12-16T17:20:51.606Z",
   "market": "us",
   "name": "Kraft Heinz Co",
   "seen": "沒有文件",
@@ -8121,7 +8124,7 @@
   "kind": "presentation"
  },
  "LOW": {
-  "at": "2026-11-26T17:02:52.762Z",
+  "at": "2026-12-16T17:21:47.627Z",
   "market": "us",
   "name": "LOWE’S COMPANIES, INC.",
   "seen": "沒有文件",
@@ -8275,6 +8278,20 @@
   "at": "2026-12-06T00:11:45.923Z",
   "market": "us",
   "name": "United Airlines Holdings, Inc.",
+  "seen": "沒有文件",
+  "kind": ""
+ },
+ "SNPS": {
+  "at": "2026-12-16T17:21:05.532Z",
+  "market": "us",
+  "name": "SYNOPSYS INC",
+  "seen": "沒有文件",
+  "kind": ""
+ },
+ "CASY": {
+  "at": "2026-12-16T17:21:38.094Z",
+  "market": "us",
+  "name": "CASEY’S GENERAL STORES, INC.",
   "seen": "沒有文件",
   "kind": ""
  }
