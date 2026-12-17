@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-17T00:12:48.690Z",
+ "generatedAt": "2026-12-17T05:59:19.809Z",
  "lookbackDays": 3,
  "counts": {
   "high": 67,
-  "medium": 325,
+  "medium": 588,
   "low": 1914,
-  "total": 2306
+  "total": 2569
  },
  "queue": [
   {
@@ -680,6 +680,2960 @@
   },
   {
    "market": "us",
+   "symbol": "AVGO",
+   "forms": [
+    "10-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LESLQ",
+   "forms": [
+    "10-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NDSN",
+   "forms": [
+    "10-K",
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TTC",
+   "forms": [
+    "10-K",
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "COST",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "KCRD",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NTCS",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SMIO",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SEGG",
+   "forms": [
+    "10-Q"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GIB",
+   "forms": [
+    "40-F",
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AIFU",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AEC",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ARGX",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AHNRF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ACB",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "USAS",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ARCXF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "COOTW",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BCLYF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BTCT",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BTQ",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BAIDF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BIYA",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BAOS",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BORR",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CCTG",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CVE",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CNEY",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CSTE",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GOOS",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CLBT",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CLVLF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CUPR",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DAVI",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DEFT",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "EC",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "EXK",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "EIPAF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ELBM",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ELE",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ELLO",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ENLV",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AG",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FER",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CRGOW",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GNMSF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GLNG",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GRVY",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HDB",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HBCYF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HAFN",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "INLF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IRS",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "JL",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "KB",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "KNOP",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DETX",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LZM-WT",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LUD",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MINE",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MBAI",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MKDWW",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BMA",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MTEKW",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MGN",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MTA",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TMCR",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "OKYO",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "OGI",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ONEG",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "OSDVF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PPLAF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PMA",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "POWB",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PRFX",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PUKPF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ZYN",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PPENF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AIIOW",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RDPTF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RNTZ",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RUBI",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SLBT",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "STKE",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "STMEF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SPRC",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SRL",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SRAD",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TSMWF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TCMFF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TRMD",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TREO",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TOUR",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TURB",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "UMC",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FXHO",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "VRXAW",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "VSOGF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "WBUY",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "WRN",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IQ",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GSCCF",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NWCLW",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "VVVV",
+   "forms": [
+    "6-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ABM",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "WMS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AIAI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AIB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AIN",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AEE",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AREBW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AERGP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ALDS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AUUD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AZO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AVA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ACET",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AGLTW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ALKS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ANG-PD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ANDE",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "APP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AURA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AVAT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AXIL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AXINU",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AXM",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BANR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BMRA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BKV",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BCO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BKU",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BEAM",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BSEM",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BXC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "BHFAP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CFFI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CAL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CHMG",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DAICW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CSAI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "COHU",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CVBF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CFOR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CAPNU",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CLNE",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CHRS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CMPX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CRTO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CTSO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "QBTS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DAKT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DRTTF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DBX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DVLT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "DBGI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IRON",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ELTP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "UUUU",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "EOG",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "EVI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "EXOZ",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "EXE",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "XLABW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "EYPT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FFAI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FFR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "THFF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FLEX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FOXF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FULTP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FRVO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FHTX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "FOX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ULCC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GL-PD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GSBC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GYRE",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GANX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GLXZ",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GLOH",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ALISR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GEGGL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GWRE",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HBT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HCIIP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HL-PB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HGIT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HBCP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HOPE",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HAPN",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HRMY",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HIGR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IBEX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IEP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ICCC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "INTG",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IXHL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NGVT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TRNR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IMAQW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ISTR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "JBL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "JBS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "WLYB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "JSPR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "JTAI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "JUSH",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "KBR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "KFRC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "KRYS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LEN-B",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LFCR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LFMDP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LHAI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "LVWWQ",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MLKN",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MIRA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "MTVA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NWSLL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NXGLW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NUS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "KITTW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NUMD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "OMC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "OPXS",
+   "forms": [
+    "8-K",
+    "10-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ORC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "OVV",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PAR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PKBK",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PDSB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PRSI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PRXA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PGR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PEG",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PANL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PEB-PH",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PECO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PRAX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "NVACW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "PSA-PF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "QCRH",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "REGCO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ROG",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RUMBW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RPDL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RSVR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "RZLT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SHOE",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SLRC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SWK",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SYY",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SCNX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SDCH",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SVAQW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "STI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SFBC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SFIX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "APACR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "STRD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SRTM",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TGEN",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "WULF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "THO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TICAW",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TMC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TMP",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TGL",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TFC-PR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TPTS",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "GEDC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "CIIT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TZIC",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "HURA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "TPB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "UFPI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "UMH-PD",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "UNFI",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "VPRB",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "VXRT",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "VYLR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "WSBF",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "SAFX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "XMAX",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "XTIA",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "XENE",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ZYME",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ATYR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "ECOR",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "IBIO",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
+   "symbol": "AIRE",
+   "forms": [
+    "8-K"
+   ],
+   "eventDate": "20261216",
+   "reason": "SEC 新申報",
+   "priority": "MEDIUM"
+  },
+  {
+   "market": "us",
    "symbol": "AERA",
    "forms": [
     "10-K"
@@ -742,16 +3696,6 @@
   {
    "market": "us",
    "symbol": "LIVE",
-   "forms": [
-    "10-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "OPXS",
    "forms": [
     "10-K"
    ],
@@ -1025,16 +3969,6 @@
   },
   {
    "market": "us",
-   "symbol": "ARCXF",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
    "symbol": "AZI",
    "forms": [
     "6-K"
@@ -1076,16 +4010,6 @@
   {
    "market": "us",
    "symbol": "BSRT",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "BTQ",
    "forms": [
     "6-K"
    ],
@@ -1305,16 +4229,6 @@
   },
   {
    "market": "us",
-   "symbol": "ELE",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
    "symbol": "SYAXF",
    "forms": [
     "6-K"
@@ -1326,16 +4240,6 @@
   {
    "market": "us",
    "symbol": "EHGO",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "GNMSF",
    "forms": [
     "6-K"
    ],
@@ -1385,27 +4289,7 @@
   },
   {
    "market": "us",
-   "symbol": "HDB",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
    "symbol": "HIHO",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "HBCYF",
    "forms": [
     "6-K"
    ],
@@ -1426,16 +4310,6 @@
   {
    "market": "us",
    "symbol": "IBN",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "IRS",
    "forms": [
     "6-K"
    ],
@@ -1555,16 +4429,6 @@
   },
   {
    "market": "us",
-   "symbol": "LZM-WT",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
    "symbol": "UZX",
    "forms": [
     "6-K"
@@ -1606,16 +4470,6 @@
   {
    "market": "us",
    "symbol": "MMA",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "BMA",
    "forms": [
     "6-K"
    ],
@@ -1675,16 +4529,6 @@
   },
   {
    "market": "us",
-   "symbol": "OGI",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
    "symbol": "OPRA",
    "forms": [
     "6-K"
@@ -1715,37 +4559,7 @@
   },
   {
    "market": "us",
-   "symbol": "POWB",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "PUKPF",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
    "symbol": "PBMLF",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "PPENF",
    "forms": [
     "6-K"
    ],
@@ -1795,27 +4609,7 @@
   },
   {
    "market": "us",
-   "symbol": "RNTZ",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
    "symbol": "RLNDF",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "RUBI",
    "forms": [
     "6-K"
    ],
@@ -1845,16 +4639,6 @@
   },
   {
    "market": "us",
-   "symbol": "STKE",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
    "symbol": "MSLE",
    "forms": [
     "6-K"
@@ -1865,27 +4649,7 @@
   },
   {
    "market": "us",
-   "symbol": "SRL",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
    "symbol": "MTTCF",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "TCMFF",
    "forms": [
     "6-K"
    ],
@@ -1946,16 +4710,6 @@
   {
    "market": "us",
    "symbol": "VSA",
-   "forms": [
-    "6-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "VSOGF",
    "forms": [
     "6-K"
    ],
@@ -2035,27 +4789,7 @@
   },
   {
    "market": "us",
-   "symbol": "AIB",
-   "forms": [
-    "8-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
    "symbol": "AIRI",
-   "forms": [
-    "8-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "AIN",
    "forms": [
     "8-K"
    ],
@@ -2635,26 +5369,6 @@
   },
   {
    "market": "us",
-   "symbol": "FFAI",
-   "forms": [
-    "8-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "FFR",
-   "forms": [
-    "8-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
    "symbol": "FBNC",
    "forms": [
     "8-K"
@@ -2676,16 +5390,6 @@
   {
    "market": "us",
    "symbol": "FRAF",
-   "forms": [
-    "8-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "FULTP",
    "forms": [
     "8-K"
    ],
@@ -2856,16 +5560,6 @@
   {
    "market": "us",
    "symbol": "HTB",
-   "forms": [
-    "8-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "IEP",
    "forms": [
     "8-K"
    ],
@@ -3155,16 +5849,6 @@
   },
   {
    "market": "us",
-   "symbol": "MIRA",
-   "forms": [
-    "8-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
    "symbol": "MSM",
    "forms": [
     "8-K"
@@ -3205,27 +5889,7 @@
   },
   {
    "market": "us",
-   "symbol": "NWSLL",
-   "forms": [
-    "8-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
    "symbol": "NNUP",
-   "forms": [
-    "8-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "NDSN",
    "forms": [
     "8-K"
    ],
@@ -3375,16 +6039,6 @@
   },
   {
    "market": "us",
-   "symbol": "PDSB",
-   "forms": [
-    "8-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
    "symbol": "PAG",
    "forms": [
     "8-K"
@@ -3456,16 +6110,6 @@
   {
    "market": "us",
    "symbol": "PDPA",
-   "forms": [
-    "8-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "PEB-PH",
    "forms": [
     "8-K"
    ],
@@ -3676,16 +6320,6 @@
   {
    "market": "us",
    "symbol": "TEGO",
-   "forms": [
-    "8-K"
-   ],
-   "eventDate": "20261215",
-   "reason": "SEC 新申報",
-   "priority": "MEDIUM"
-  },
-  {
-   "market": "us",
-   "symbol": "THO",
    "forms": [
     "8-K"
    ],
