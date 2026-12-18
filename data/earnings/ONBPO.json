@@ -1,0 +1,48 @@
+{
+ "symbol": "ONBPO",
+ "market": "us",
+ "name": "Old National Bancorp",
+ "quarter": "2026 Q3（2026-07-01～2026-09-30）",
+ "quarterTag": "2026Q3",
+ "source": "SEC EDGAR XBRL 官方申報資料",
+ "official": {
+  "market": "us",
+  "name": "Old National Bancorp",
+  "currency": "億美元",
+  "periodStart": "2026-07-01",
+  "periodEnd": "2026-09-30",
+  "year": 2026,
+  "season": "Q3",
+  "form": "10-Q",
+  "營業收入": "9.17",
+  "營業毛利": null,
+  "營業利益": null,
+  "本期淨利": "2.54",
+  "每股盈餘": 0.66,
+  "營運現金流": null,
+  "資本支出": null,
+  "自由現金流": null
+ },
+ "pressRelease": {
+  "filedAt": "2026-10-21",
+  "form": "8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/707179/000162828026066598/onb_exhibit991er3q26.htm"
+ },
+ "docKind": "",
+ "savedAt": "2026-12-18T22:15:52.663Z",
+ "result": {
+  "revenue": "Old National Bancorp 2026年第三季營業收入為 9.17 億美元。",
+  "eps": "本季每股盈餘（EPS）為 0.66 美元。",
+  "margins": "本季淨利率為 27.7%。由於官方未提供營業毛利與營業利益相關數據，故無法計算毛利率與營業利益率。",
+  "fcf": "未提供",
+  "capex": "未提供",
+  "guidance": "公司未於本次資料提供財測。",
+  "outlook": "公司本季存款總額為 576 億美元，年化成長率達 10.6%。貸款總額為 512 億美元，年化成長率為 2.9%，顯示資產負債表規模持續擴張。",
+  "highlights": "• 期末存款總額達 576 億美元，年化成長率 10.6%。<br>• 期末貸款總額達 512 億美元，年化成長率 2.9%。<br>• 存款成本為 179 bps，較先前上升 8 bps。",
+  "concerns": "• 呆帳沖銷（Net charge-offs）佔平均貸款比率為 27 bps，高於前期的 26 bps。<br>• 商業貸款案源（Commercial pipeline）總額為 44 億美元，較第二季紀錄高點下降 20%。",
+  "risks": "• 貸款與存款比率（Loan to deposit ratio）為 89%，需持續監控流動性與資金成本變化。<br>• 呆帳沖銷比率與存款成本均呈現上升趨勢，可能對未來獲利能力造成壓力。",
+  "keyPoints": "• 本季淨利為 2.54 億美元，每股盈餘為 0.66 美元。<br>• 存款總額平均為 569 億美元，較前季增加 13 億美元。<br>• 商業與工業貸款成長 1.48 億美元，商業不動產貸款成長 1.573 億美元。",
+  "guidanceOfficial": "公司未於本次資料提供財測。",
+  "segments": "• 商業與工業貸款：成長 1.48 億美元。<br>• 商業不動產貸款：成長 1.573 億美元。"
+ }
+}
