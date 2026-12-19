@@ -5121,7 +5121,7 @@
   "kind": ""
  },
  "ASTS": {
-  "at": "2026-11-18T11:57:52.300Z",
+  "at": "2026-12-19T05:22:03.509Z",
   "market": "us",
   "name": "AST SpaceMobile, Inc.",
   "seen": "2026Q3",
@@ -5430,11 +5430,11 @@
   "kind": "presentation"
  },
  "DRI": {
-  "at": "2026-10-24T14:20:47.496Z",
+  "at": "2026-12-19T05:24:11.284Z",
   "market": "us",
   "name": "DARDEN RESTAURANTS, INC.",
-  "seen": "2027Q1",
-  "kind": "transcript"
+  "seen": "沒有文件",
+  "kind": ""
  },
  "HRL": {
   "at": "2026-12-04T14:59:56.761Z",
@@ -5558,9 +5558,9 @@
   "kind": "presentation"
  },
  "AZO": {
-  "at": "2026-12-17T06:02:47.167Z",
+  "at": "2026-12-19T05:22:07.017Z",
   "market": "us",
-  "name": "AutoZone, Inc.",
+  "name": "AUTOZONE INC",
   "seen": "沒有文件",
   "kind": ""
  },
@@ -6223,13 +6223,13 @@
   "kind": ""
  },
  "LNT": {
-  "at": "2026-12-11T23:40:32.252Z",
+  "at": "2026-12-19T05:22:12.921Z",
   "market": "us",
   "name": "ALLIANT ENERGY CORPORATION",
   "seen": "2026Q3",
   "kind": "presentation",
   "done": "2026Q3",
-  "pending": true,
+  "pending": false,
   "pendingSince": "2026-10-29T11:18:46.087Z"
  },
  "APH": {
@@ -6250,13 +6250,13 @@
   "pendingSince": "2026-10-29T11:19:03.407Z"
  },
  "CHRW": {
-  "at": "2026-12-11T23:40:26.330Z",
+  "at": "2026-12-19T05:22:23.690Z",
   "market": "us",
   "name": "C.H. Robinson Worldwide, Inc.",
   "seen": "2026Q3",
   "kind": "presentation",
   "done": "2026Q3",
-  "pending": true,
+  "pending": false,
   "pendingSince": "2026-10-29T11:19:17.683Z"
  },
  "EBAY": {
@@ -6280,7 +6280,7 @@
   "pendingSince": ""
  },
  "FLEX": {
-  "at": "2026-12-17T06:03:04.672Z",
+  "at": "2026-12-19T05:24:20.679Z",
   "market": "us",
   "name": "FLEX LTD.",
   "seen": "沒有文件",
@@ -6311,20 +6311,20 @@
   "pendingSince": "2026-10-29T18:34:20.989Z"
  },
  "KMB": {
-  "at": "2026-11-05T09:17:10.876Z",
+  "at": "2026-12-19T05:24:28.622Z",
   "market": "us",
-  "name": "KIMBERLY CLARK CORP",
+  "name": "KIMBERLY-CLARK CORPORATION",
   "seen": "沒有文件",
   "kind": ""
  },
  "KLAC": {
-  "at": "2026-12-13T06:01:10.340Z",
+  "at": "2026-12-19T05:24:32.432Z",
   "market": "us",
   "name": "KLA CORP",
   "seen": "2027Q1",
   "kind": "commentary",
   "done": "2027Q1",
-  "pending": true,
+  "pending": false,
   "pendingSince": "2026-10-29T18:34:41.278Z"
  },
  "LH": {
@@ -6646,9 +6646,9 @@
   "kind": ""
  },
  "ICE": {
-  "at": "2026-10-30T18:04:20.292Z",
+  "at": "2026-12-19T05:24:24.730Z",
   "market": "us",
-  "name": "INTERCONTINENTAL EXCHANGE, INC.",
+  "name": "Intercontinental Exchange, Inc.",
   "seen": "2026Q3",
   "kind": "transcript"
  },
@@ -6758,7 +6758,7 @@
   "kind": ""
  },
  "DASH": {
-  "at": "2026-10-31T05:56:04.948Z",
+  "at": "2026-12-19T05:24:15.338Z",
   "market": "us",
   "name": "DOORDASH, INC.",
   "seen": "2026Q3",
@@ -7016,7 +7016,7 @@
   "kind": ""
  },
  "PGR": {
-  "at": "2026-12-17T06:04:06.518Z",
+  "at": "2026-12-19T05:24:46.427Z",
   "market": "us",
   "name": "PROGRESSIVE CORP/OH/",
   "seen": "沒有文件",
@@ -7258,7 +7258,7 @@
   "kind": ""
  },
  "PNW": {
-  "at": "2026-11-07T06:37:54.349Z",
+  "at": "2026-12-19T05:24:42.136Z",
   "market": "us",
   "name": "PINNACLE WEST CAPITAL CORPORATION",
   "seen": "2026Q3",
@@ -7457,7 +7457,7 @@
   "pendingSince": ""
  },
  "APP": {
-  "at": "2026-12-17T06:02:51.351Z",
+  "at": "2026-12-19T05:22:17.898Z",
   "market": "us",
   "name": "AppLovin Corporation",
   "seen": "2026Q3",
@@ -7617,11 +7617,14 @@
   "kind": ""
  },
  "CCL": {
-  "at": "2026-11-28T07:57:47.756Z",
+  "at": "2026-12-19T05:24:00.450Z",
   "market": "us",
   "name": "Carnival Corp Ltd.",
-  "seen": "2026Q3",
-  "kind": "presentation"
+  "seen": "2026Q4",
+  "kind": "presentation",
+  "done": "2026Q4",
+  "pending": true,
+  "pendingSince": "2026-12-19T05:24:00.450Z"
  },
  "COR": {
   "at": "2026-12-17T19:48:12.386Z",
@@ -8310,6 +8313,13 @@
   "market": "us",
   "name": "GENERAL MILLS, INC.",
   "seen": "季別不明",
+  "kind": "transcript"
+ },
+ "OKTA": {
+  "at": "2026-12-19T05:24:37.073Z",
+  "market": "us",
+  "name": "Okta, Inc.",
+  "seen": "2027Q3",
   "kind": "transcript"
  }
 }
