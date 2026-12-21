@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21T00:29:55.826Z",
+ "generatedAt": "2026-12-21T10:44:44.530Z",
  "lookbackDays": 3,
  "counts": {
-  "high": 3,
+  "high": 2,
   "medium": 0,
-  "low": 1985,
+  "low": 1986,
   "total": 1988
  },
  "queue": [
@@ -25,17 +25,7 @@
    "reasons": [
     "上櫃重大訊息：法說會/財報"
    ],
-   "eventDate": "1151219",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "8444",
-   "name": "綠河-KY",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151219",
+   "eventDate": "1151220",
    "priority": "HIGH"
   },
   {
@@ -15218,6 +15208,14 @@
    "market": "tw",
    "symbol": "8443",
    "name": "阿瘦",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "8444",
+   "name": "綠河-KY",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
