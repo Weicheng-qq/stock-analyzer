@@ -1,21 +1,351 @@
 {
- "generatedAt": "2026-12-21T21:07:34.203Z",
+ "generatedAt": "2026-12-22T02:44:00.076Z",
  "lookbackDays": 3,
  "counts": {
-  "high": 2,
+  "high": 35,
   "medium": 0,
-  "low": 1986,
-  "total": 1988
+  "low": 1952,
+  "total": 1987
  },
  "queue": [
   {
    "market": "tw",
-   "symbol": "7765",
-   "name": "中華資安",
+   "symbol": "1903",
+   "name": "士紙",
    "reasons": [
     "上市重大訊息：法說會/財報"
    ],
-   "eventDate": "1151220",
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6951",
+   "name": "青新-創",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "8996",
+   "name": "高力",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2428",
+   "name": "興勤",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "1710",
+   "name": "東聯",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6771",
+   "name": "平和環保-創",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "5434",
+   "name": "崇越",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6906",
+   "name": "現觀科",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6834",
+   "name": "天二科技",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "7730",
+   "name": "暉盛-創",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3043",
+   "name": "科風",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3419",
+   "name": "譁裕",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "4755",
+   "name": "三福化",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "1735",
+   "name": "日勝化",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "5222",
+   "name": "全訊",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "5546",
+   "name": "永固-KY",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6558",
+   "name": "興能高",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2753",
+   "name": "八方雲集",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "4960",
+   "name": "誠美材",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "1558",
+   "name": "伸興",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "1464",
+   "name": "得力",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "7705",
+   "name": "三商餐飲",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "4426",
+   "name": "利勤",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "1709",
+   "name": "和益",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "1312",
+   "name": "國喬",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2540",
+   "name": "愛山林",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2362",
+   "name": "藍天",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "2426",
+   "name": "鼎元",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6467",
+   "name": "泰合",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "3018",
+   "name": "隆銘綠能",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "8045",
+   "name": "達運光電",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6645",
+   "name": "金萬林-創",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "1231",
+   "name": "聯華食",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
+   "priority": "HIGH"
+  },
+  {
+   "market": "tw",
+   "symbol": "6443",
+   "name": "元晶",
+   "reasons": [
+    "上市重大訊息：法說會/財報"
+   ],
+   "eventDate": "1151221",
    "priority": "HIGH"
   },
   {
@@ -190,14 +520,6 @@
   },
   {
    "market": "tw",
-   "symbol": "1231",
-   "name": "聯華食",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "1232",
    "name": "大統益",
    "reason": "站上尚無此公司資料",
@@ -352,14 +674,6 @@
    "market": "tw",
    "symbol": "1310",
    "name": "台苯",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "1312",
-   "name": "國喬",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -790,14 +1104,6 @@
   },
   {
    "market": "tw",
-   "symbol": "1464",
-   "name": "得力",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "1465",
    "name": "偉全",
    "reason": "站上尚無此公司資料",
@@ -1126,14 +1432,6 @@
   },
   {
    "market": "tw",
-   "symbol": "1558",
-   "name": "伸興",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "1560",
    "name": "中砂",
    "reason": "站上尚無此公司資料",
@@ -1422,22 +1720,6 @@
   },
   {
    "market": "tw",
-   "symbol": "1709",
-   "name": "和益",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "1710",
-   "name": "東聯",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "1711",
    "name": "永光",
    "reason": "站上尚無此公司資料",
@@ -1576,14 +1858,6 @@
    "market": "tw",
    "symbol": "1734",
    "name": "杏輝",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "1735",
-   "name": "日勝化",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -1816,14 +2090,6 @@
    "market": "tw",
    "symbol": "1817",
    "name": "凱撒衛",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "1903",
-   "name": "士紙",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -2518,14 +2784,6 @@
   },
   {
    "market": "tw",
-   "symbol": "2314",
-   "name": "台揚",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "2316",
    "name": "楠梓電",
    "reason": "站上尚無此公司資料",
@@ -2752,14 +3010,6 @@
    "market": "tw",
    "symbol": "2360",
    "name": "致茂",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "2362",
-   "name": "藍天",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -3110,24 +3360,8 @@
   },
   {
    "market": "tw",
-   "symbol": "2426",
-   "name": "鼎元",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "2427",
    "name": "三商電",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "2428",
-   "name": "興勤",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -3710,14 +3944,6 @@
   },
   {
    "market": "tw",
-   "symbol": "2540",
-   "name": "愛山林",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "2542",
    "name": "興富發",
    "reason": "站上尚無此公司資料",
@@ -4200,14 +4426,6 @@
    "market": "tw",
    "symbol": "2752",
    "name": "豆府",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "2753",
-   "name": "八方雲集",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -4758,14 +4976,6 @@
   },
   {
    "market": "tw",
-   "symbol": "3018",
-   "name": "隆銘綠能",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "3019",
    "name": "亞光",
    "reason": "站上尚無此公司資料",
@@ -4936,14 +5146,6 @@
    "market": "tw",
    "symbol": "3042",
    "name": "晶技",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "3043",
-   "name": "科風",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -6048,14 +6250,6 @@
    "market": "tw",
    "symbol": "3416",
    "name": "融程電",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "3419",
-   "name": "譁裕",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -7662,14 +7856,6 @@
   },
   {
    "market": "tw",
-   "symbol": "4426",
-   "name": "利勤",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "4430",
    "name": "耀億",
    "reason": "站上尚無此公司資料",
@@ -8350,14 +8536,6 @@
   },
   {
    "market": "tw",
-   "symbol": "4755",
-   "name": "三福化",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "4760",
    "name": "勤凱科技",
    "reason": "站上尚無此公司資料",
@@ -8710,14 +8888,6 @@
   },
   {
    "market": "tw",
-   "symbol": "4960",
-   "name": "誠美材",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "4961",
    "name": "天鈺",
    "reason": "站上尚無此公司資料",
@@ -8992,14 +9162,6 @@
    "market": "tw",
    "symbol": "5220",
    "name": "萬達光電",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "5222",
-   "name": "全訊",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -9470,14 +9632,6 @@
   },
   {
    "market": "tw",
-   "symbol": "5434",
-   "name": "崇越",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "5438",
    "name": "東友",
    "reason": "站上尚無此公司資料",
@@ -9832,14 +9986,6 @@
    "market": "tw",
    "symbol": "5543",
    "name": "桓鼎-KY",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "5546",
-   "name": "永固-KY",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -11398,14 +11544,6 @@
   },
   {
    "market": "tw",
-   "symbol": "6443",
-   "name": "元晶",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "6446",
    "name": "藥華藥",
    "reason": "站上尚無此公司資料",
@@ -11464,14 +11602,6 @@
    "market": "tw",
    "symbol": "6465",
    "name": "威潤",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "6467",
-   "name": "泰合",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -11830,14 +11960,6 @@
   },
   {
    "market": "tw",
-   "symbol": "6558",
-   "name": "興能高",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "6560",
    "name": "欣普羅",
    "reason": "站上尚無此公司資料",
@@ -12184,14 +12306,6 @@
    "market": "tw",
    "symbol": "6643",
    "name": "M31",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "6645",
-   "name": "金萬林-創",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -12694,14 +12808,6 @@
   },
   {
    "market": "tw",
-   "symbol": "6771",
-   "name": "平和環保-創",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "6776",
    "name": "展碁國際",
    "reason": "站上尚無此公司資料",
@@ -12880,14 +12986,6 @@
    "market": "tw",
    "symbol": "6831",
    "name": "邁科",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "6834",
-   "name": "天二科技",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -13166,14 +13264,6 @@
   },
   {
    "market": "tw",
-   "symbol": "6906",
-   "name": "現觀科",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "6907",
    "name": "雅特力-KY",
    "reason": "站上尚無此公司資料",
@@ -13376,14 +13466,6 @@
    "market": "tw",
    "symbol": "6949",
    "name": "沛爾*-創",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "6951",
-   "name": "青新-創",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -13622,14 +13704,6 @@
   },
   {
    "market": "tw",
-   "symbol": "7705",
-   "name": "三商餐飲",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "7708",
    "name": "全家餐飲",
    "reason": "站上尚無此公司資料",
@@ -13750,14 +13824,6 @@
   },
   {
    "market": "tw",
-   "symbol": "7730",
-   "name": "暉盛-創",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "7732",
    "name": "金興精密",
    "reason": "站上尚無此公司資料",
@@ -13864,6 +13930,14 @@
    "market": "tw",
    "symbol": "7760",
    "name": "享溫馨",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "7765",
+   "name": "中華資安",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -14344,14 +14418,6 @@
    "market": "tw",
    "symbol": "8044",
    "name": "網家",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "8045",
-   "name": "達運光電",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -15560,14 +15626,6 @@
    "market": "tw",
    "symbol": "8942",
    "name": "森鉅",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "8996",
-   "name": "高力",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
