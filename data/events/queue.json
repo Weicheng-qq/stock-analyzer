@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T05:53:10.321Z",
+ "generatedAt": "2026-12-27T13:31:00.419Z",
  "lookbackDays": 3,
  "counts": {
   "high": 2,
@@ -15,17 +15,17 @@
    "reasons": [
     "上櫃重大訊息：法說會/財報"
    ],
-   "eventDate": "1151225",
+   "eventDate": "1151226",
    "priority": "HIGH"
   },
   {
    "market": "tw",
-   "symbol": "4609",
-   "name": "唐鋒",
+   "symbol": "4924",
+   "name": "欣厚-KY",
    "reasons": [
     "上櫃重大訊息：法說會/財報"
    ],
-   "eventDate": "1151225",
+   "eventDate": "1151226",
    "priority": "HIGH"
   },
   {
@@ -8142,6 +8142,14 @@
   },
   {
    "market": "tw",
+   "symbol": "4609",
+   "name": "唐鋒",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "4702",
    "name": "中美實",
    "reason": "站上尚無此公司資料",
@@ -8536,14 +8544,6 @@
    "market": "tw",
    "symbol": "4923",
    "name": "力士",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "4924",
-   "name": "欣厚-KY",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
