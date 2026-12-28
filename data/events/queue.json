@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-28T01:16:40.662Z",
+ "generatedAt": "2026-12-28T11:41:38.681Z",
  "lookbackDays": 3,
  "counts": {
-  "high": 2,
+  "high": 1,
   "medium": 0,
-  "low": 1986,
+  "low": 1987,
   "total": 1988
  },
  "queue": [
@@ -15,17 +15,7 @@
    "reasons": [
     "上櫃重大訊息：法說會/財報"
    ],
-   "eventDate": "1151226",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "4924",
-   "name": "欣厚-KY",
-   "reasons": [
-    "上櫃重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151226",
+   "eventDate": "1151227",
    "priority": "HIGH"
   },
   {
@@ -8544,6 +8534,14 @@
    "market": "tw",
    "symbol": "4923",
    "name": "力士",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "4924",
+   "name": "欣厚-KY",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
