@@ -1,121 +1,91 @@
 {
- "generatedAt": "2026-12-31T17:16:38.652Z",
+ "generatedAt": "2026-12-31T23:41:03.320Z",
  "lookbackDays": 3,
  "counts": {
-  "high": 26,
+  "high": 23,
   "medium": 383,
-  "low": 1965,
-  "total": 2374
+  "low": 1967,
+  "total": 2373
  },
  "queue": [
   {
    "market": "tw",
-   "symbol": "6257",
-   "name": "矽格",
+   "symbol": "6585",
+   "name": "鼎基",
    "reasons": [
     "上市重大訊息：法說會/財報"
    ],
-   "eventDate": "1151230",
+   "eventDate": "1151231",
    "priority": "HIGH"
   },
   {
    "market": "tw",
-   "symbol": "2890",
-   "name": "永豐金",
+   "symbol": "2884",
+   "name": "玉山金",
    "reasons": [
     "上市重大訊息：法說會/財報"
    ],
-   "eventDate": "1151230",
+   "eventDate": "1151231",
    "priority": "HIGH"
   },
   {
    "market": "tw",
-   "symbol": "6415",
-   "name": "矽力*-KY",
+   "symbol": "1529",
+   "name": "樂事綠能",
    "reasons": [
     "上市重大訊息：法說會/財報"
    ],
-   "eventDate": "1151230",
+   "eventDate": "1151231",
    "priority": "HIGH"
   },
   {
    "market": "tw",
-   "symbol": "2327",
-   "name": "國巨*",
+   "symbol": "6541",
+   "name": "泰福-KY",
    "reasons": [
     "上市重大訊息：法說會/財報"
    ],
-   "eventDate": "1151230",
+   "eventDate": "1151231",
    "priority": "HIGH"
   },
   {
    "market": "tw",
-   "symbol": "9912",
-   "name": "偉聯",
+   "symbol": "2881",
+   "name": "富邦金",
    "reasons": [
     "上市重大訊息：法說會/財報"
    ],
-   "eventDate": "1151230",
+   "eventDate": "1151231",
    "priority": "HIGH"
   },
   {
    "market": "tw",
-   "symbol": "3008",
-   "name": "大立光",
+   "symbol": "3167",
+   "name": "大量",
    "reasons": [
     "上市重大訊息：法說會/財報"
    ],
-   "eventDate": "1151230",
+   "eventDate": "1151231",
    "priority": "HIGH"
   },
   {
    "market": "tw",
-   "symbol": "2408",
-   "name": "南亞科",
+   "symbol": "2454",
+   "name": "聯發科",
    "reasons": [
     "上市重大訊息：法說會/財報"
    ],
-   "eventDate": "1151230",
+   "eventDate": "1151231",
    "priority": "HIGH"
   },
   {
    "market": "tw",
-   "symbol": "2885",
-   "name": "元大金",
+   "symbol": "6281",
+   "name": "全國電",
    "reasons": [
     "上市重大訊息：法說會/財報"
    ],
-   "eventDate": "1151230",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "3593",
-   "name": "力銘",
-   "reasons": [
-    "上市重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151230",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "2705",
-   "name": "六福",
-   "reasons": [
-    "上市重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151230",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "3057",
-   "name": "喬鼎",
-   "reasons": [
-    "上市重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151230",
+   "eventDate": "1151231",
    "priority": "HIGH"
   },
   {
@@ -452,7 +422,7 @@
   },
   {
    "market": "us",
-   "symbol": "BAIDF",
+   "symbol": "BIDU",
    "forms": [
     "6-K"
    ],
@@ -542,7 +512,7 @@
   },
   {
    "market": "us",
-   "symbol": "CLVLF",
+   "symbol": "CUVL",
    "forms": [
     "6-K"
    ],
@@ -572,7 +542,7 @@
   },
   {
    "market": "us",
-   "symbol": "EIPAF",
+   "symbol": "E",
    "forms": [
     "6-K"
    ],
@@ -602,7 +572,7 @@
   },
   {
    "market": "us",
-   "symbol": "FRSPF",
+   "symbol": "PHOS",
    "forms": [
     "6-K"
    ],
@@ -642,7 +612,7 @@
   },
   {
    "market": "us",
-   "symbol": "GDHLF",
+   "symbol": "GDS",
    "forms": [
     "6-K"
    ],
@@ -682,7 +652,7 @@
   },
   {
    "market": "us",
-   "symbol": "HBCYF",
+   "symbol": "HSBC",
    "forms": [
     "6-K"
    ],
@@ -692,7 +662,7 @@
   },
   {
    "market": "us",
-   "symbol": "HMDCF",
+   "symbol": "HCM",
    "forms": [
     "6-K"
    ],
@@ -792,7 +762,7 @@
   },
   {
    "market": "us",
-   "symbol": "KCLHF",
+   "symbol": "KC",
    "forms": [
     "6-K"
    ],
@@ -802,7 +772,7 @@
   },
   {
    "market": "us",
-   "symbol": "GLPGF",
+   "symbol": "LKFT",
    "forms": [
     "6-K"
    ],
@@ -952,7 +922,7 @@
   },
   {
    "market": "us",
-   "symbol": "OSDVF",
+   "symbol": "OGGWZ",
    "forms": [
     "6-K"
    ],
@@ -982,7 +952,7 @@
   },
   {
    "market": "us",
-   "symbol": "PUKPF",
+   "symbol": "PUK",
    "forms": [
     "6-K"
    ],
@@ -1022,7 +992,7 @@
   },
   {
    "market": "us",
-   "symbol": "RKLIF",
+   "symbol": "RTO",
    "forms": [
     "6-K"
    ],
@@ -1042,7 +1012,7 @@
   },
   {
    "market": "us",
-   "symbol": "HXSCL",
+   "symbol": "SKHY",
    "forms": [
     "6-K"
    ],
@@ -1062,7 +1032,7 @@
   },
   {
    "market": "us",
-   "symbol": "SMFNF",
+   "symbol": "SMFG",
    "forms": [
     "6-K"
    ],
@@ -1122,7 +1092,7 @@
   },
   {
    "market": "us",
-   "symbol": "VSOGF",
+   "symbol": "VIST",
    "forms": [
     "6-K"
    ],
@@ -1252,7 +1222,7 @@
   },
   {
    "market": "us",
-   "symbol": "AREBW",
+   "symbol": "AREB",
    "forms": [
     "8-K"
    ],
@@ -1472,7 +1442,7 @@
   },
   {
    "market": "us",
-   "symbol": "CPTKW",
+   "symbol": "CRWPF",
    "forms": [
     "8-K"
    ],
@@ -1592,7 +1562,7 @@
   },
   {
    "market": "us",
-   "symbol": "FOXOW",
+   "symbol": "FOXO",
    "forms": [
     "8-K"
    ],
@@ -1602,7 +1572,7 @@
   },
   {
    "market": "us",
-   "symbol": "FCELB",
+   "symbol": "FCEL",
    "forms": [
     "8-K"
    ],
@@ -1732,7 +1702,7 @@
   },
   {
    "market": "us",
-   "symbol": "ICRP",
+   "symbol": "ICR-PA",
    "forms": [
     "8-K"
    ],
@@ -1862,7 +1832,7 @@
   },
   {
    "market": "us",
-   "symbol": "MKLYR",
+   "symbol": "MKLYU",
    "forms": [
     "8-K"
    ],
@@ -1882,7 +1852,7 @@
   },
   {
    "market": "us",
-   "symbol": "NWSLL",
+   "symbol": "NWS",
    "forms": [
     "8-K"
    ],
@@ -1962,7 +1932,7 @@
   },
   {
    "market": "us",
-   "symbol": "OFSSO",
+   "symbol": "OFSSH",
    "forms": [
     "8-K"
    ],
@@ -2042,7 +2012,7 @@
   },
   {
    "market": "us",
-   "symbol": "RWTN",
+   "symbol": "RWTP",
    "forms": [
     "8-K"
    ],
@@ -2122,7 +2092,7 @@
   },
   {
    "market": "us",
-   "symbol": "SHAZW",
+   "symbol": "SHAZ",
    "forms": [
     "8-K"
    ],
@@ -2172,7 +2142,7 @@
   },
   {
    "market": "us",
-   "symbol": "SWDS",
+   "symbol": "SWDR",
    "forms": [
     "8-K"
    ],
@@ -2262,7 +2232,7 @@
   },
   {
    "market": "us",
-   "symbol": "ZCARW",
+   "symbol": "ZCAR",
    "forms": [
     "8-K"
    ],
@@ -2293,7 +2263,7 @@
   },
   {
    "market": "us",
-   "symbol": "CETXP",
+   "symbol": "CETX",
    "forms": [
     "10-K"
    ],
@@ -2384,7 +2354,7 @@
   },
   {
    "market": "us",
-   "symbol": "PRNAF",
+   "symbol": "ATHE",
    "forms": [
     "6-K"
    ],
@@ -2394,7 +2364,7 @@
   },
   {
    "market": "us",
-   "symbol": "ARCXF",
+   "symbol": "MT",
    "forms": [
     "6-K"
    ],
@@ -2454,7 +2424,7 @@
   },
   {
    "market": "us",
-   "symbol": "BRSYF",
+   "symbol": "BWAY",
    "forms": [
     "6-K"
    ],
@@ -2554,7 +2524,7 @@
   },
   {
    "market": "us",
-   "symbol": "STOHF",
+   "symbol": "EQNR",
    "forms": [
     "6-K"
    ],
@@ -2564,7 +2534,7 @@
   },
   {
    "market": "us",
-   "symbol": "FRFFF",
+   "symbol": "FRFHF",
    "forms": [
     "6-K"
    ],
@@ -2604,7 +2574,7 @@
   },
   {
    "market": "us",
-   "symbol": "HGMCF",
+   "symbol": "HMY",
    "forms": [
     "6-K"
    ],
@@ -2624,7 +2594,7 @@
   },
   {
    "market": "us",
-   "symbol": "HLNCF",
+   "symbol": "HLN",
    "forms": [
     "6-K"
    ],
@@ -2664,7 +2634,7 @@
   },
   {
    "market": "us",
-   "symbol": "INGVF",
+   "symbol": "ING",
    "forms": [
     "6-K"
    ],
@@ -2674,7 +2644,7 @@
   },
   {
    "market": "us",
-   "symbol": "ICHGF",
+   "symbol": "IHG",
    "forms": [
     "6-K"
    ],
@@ -2734,7 +2704,7 @@
   },
   {
    "market": "us",
-   "symbol": "LAAOF",
+   "symbol": "LI",
    "forms": [
     "6-K"
    ],
@@ -2804,7 +2774,7 @@
   },
   {
    "market": "us",
-   "symbol": "NEWEN",
+   "symbol": "NGG",
    "forms": [
     "6-K"
    ],
@@ -2844,7 +2814,7 @@
   },
   {
    "market": "us",
-   "symbol": "PHTCF",
+   "symbol": "PHI",
    "forms": [
     "6-K"
    ],
@@ -2874,7 +2844,7 @@
   },
   {
    "market": "us",
-   "symbol": "PPENF",
+   "symbol": "PAM",
    "forms": [
     "6-K"
    ],
@@ -3014,7 +2984,7 @@
   },
   {
    "market": "us",
-   "symbol": "UNLYF",
+   "symbol": "UL",
    "forms": [
     "6-K"
    ],
@@ -3034,7 +3004,7 @@
   },
   {
    "market": "us",
-   "symbol": "VODPF",
+   "symbol": "VOD",
    "forms": [
     "6-K"
    ],
@@ -3174,7 +3144,7 @@
   },
   {
    "market": "us",
-   "symbol": "ALCUF",
+   "symbol": "ALCYF",
    "forms": [
     "8-K"
    ],
@@ -3404,7 +3374,7 @@
   },
   {
    "market": "us",
-   "symbol": "CSTWF",
+   "symbol": "CSTAF",
    "forms": [
     "8-K"
    ],
@@ -3424,7 +3394,7 @@
   },
   {
    "market": "us",
-   "symbol": "CRACW",
+   "symbol": "CRACU",
    "forms": [
     "8-K"
    ],
@@ -3474,7 +3444,7 @@
   },
   {
    "market": "us",
-   "symbol": "SVAQW",
+   "symbol": "EIGQW",
    "forms": [
     "8-K"
    ],
@@ -3584,7 +3554,7 @@
   },
   {
    "market": "us",
-   "symbol": "HAVAU",
+   "symbol": "HAVAR",
    "forms": [
     "8-K"
    ],
@@ -3654,7 +3624,7 @@
   },
   {
    "market": "us",
-   "symbol": "KPHMW",
+   "symbol": "KPRX",
    "forms": [
     "8-K"
    ],
@@ -3774,7 +3744,7 @@
   },
   {
    "market": "us",
-   "symbol": "ONFOP",
+   "symbol": "ONFOW",
    "forms": [
     "8-K"
    ],
@@ -3874,7 +3844,7 @@
   },
   {
    "market": "us",
-   "symbol": "SPKWF",
+   "symbol": "SPKLF",
    "forms": [
     "8-K"
    ],
@@ -5098,14 +5068,6 @@
    "market": "tw",
    "symbol": "1528",
    "name": "恩德",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "1529",
-   "name": "樂事綠能",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -6632,6 +6594,14 @@
   },
   {
    "market": "tw",
+   "symbol": "2327",
+   "name": "國巨*",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "2328",
    "name": "廣宇",
    "reason": "站上尚無此公司資料",
@@ -7064,6 +7034,14 @@
   },
   {
    "market": "tw",
+   "symbol": "2408",
+   "name": "南亞科",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "2409",
    "name": "友達",
    "reason": "站上尚無此公司資料",
@@ -7314,14 +7292,6 @@
    "market": "tw",
    "symbol": "2453",
    "name": "凌群",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "2454",
-   "name": "聯發科",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -8072,6 +8042,14 @@
   },
   {
    "market": "tw",
+   "symbol": "2705",
+   "name": "六福",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "2706",
    "name": "第一店",
    "reason": "站上尚無此公司資料",
@@ -8408,14 +8386,6 @@
   },
   {
    "market": "tw",
-   "symbol": "2881",
-   "name": "富邦金",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "2882",
    "name": "國泰金",
    "reason": "站上尚無此公司資料",
@@ -8432,8 +8402,8 @@
   },
   {
    "market": "tw",
-   "symbol": "2884",
-   "name": "玉山金",
+   "symbol": "2885",
+   "name": "元大金",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -8458,6 +8428,14 @@
    "market": "tw",
    "symbol": "2889",
    "name": "國票金",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "2890",
+   "name": "永豐金",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -8714,6 +8692,14 @@
    "market": "tw",
    "symbol": "3006",
    "name": "晶豪科",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "3008",
+   "name": "大立光",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -9064,6 +9050,14 @@
   },
   {
    "market": "tw",
+   "symbol": "3057",
+   "name": "喬鼎",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "3058",
    "name": "立德",
    "reason": "站上尚無此公司資料",
@@ -9370,14 +9364,6 @@
    "market": "tw",
    "symbol": "3164",
    "name": "景岳",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "3167",
-   "name": "大量",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -10658,6 +10644,14 @@
    "market": "tw",
    "symbol": "3592",
    "name": "瑞鼎",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "3593",
+   "name": "力銘",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -14984,6 +14978,14 @@
   },
   {
    "market": "tw",
+   "symbol": "6257",
+   "name": "矽格",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "6259",
    "name": "百徽",
    "reason": "站上尚無此公司資料",
@@ -15112,14 +15114,6 @@
   },
   {
    "market": "tw",
-   "symbol": "6281",
-   "name": "全國電",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "6282",
    "name": "康舒",
    "reason": "站上尚無此公司資料",
@@ -15218,6 +15212,14 @@
    "market": "tw",
    "symbol": "6414",
    "name": "樺漢",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "6415",
+   "name": "矽力*-KY",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -15680,14 +15682,6 @@
   },
   {
    "market": "tw",
-   "symbol": "6541",
-   "name": "泰福-KY",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
    "symbol": "6542",
    "name": "隆中",
    "reason": "站上尚無此公司資料",
@@ -15858,14 +15852,6 @@
    "market": "tw",
    "symbol": "6584",
    "name": "南俊國際",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "6585",
-   "name": "鼎基",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -16242,14 +16228,6 @@
    "market": "tw",
    "symbol": "6672",
    "name": "騰輝電子-KY",
-   "reason": "站上尚無此公司資料",
-   "officialQuarter": "2026 第3季",
-   "priority": "LOW"
-  },
-  {
-   "market": "tw",
-   "symbol": "6674",
-   "name": "鋐寶科技",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -19554,6 +19532,14 @@
    "market": "tw",
    "symbol": "9911",
    "name": "櫻花",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "9912",
+   "name": "偉聯",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"

@@ -1,0 +1,48 @@
+{
+ "symbol": "RWTP",
+ "market": "us",
+ "name": "REDWOOD TRUST INC",
+ "quarter": "2026 Q3（2026-07-01～2026-09-30）",
+ "quarterTag": "2026Q3",
+ "source": "SEC EDGAR XBRL 官方申報資料",
+ "official": {
+  "market": "us",
+  "name": "REDWOOD TRUST INC",
+  "currency": "億美元",
+  "periodStart": "2026-07-01",
+  "periodEnd": "2026-09-30",
+  "year": 2026,
+  "season": "Q3",
+  "form": "10-Q",
+  "營業收入": "4.46",
+  "營業毛利": null,
+  "營業利益": null,
+  "本期淨利": "-0.46",
+  "每股盈餘": -0.39,
+  "營運現金流": null,
+  "資本支出": null,
+  "自由現金流": null
+ },
+ "pressRelease": {
+  "filedAt": "2026-07-28",
+  "form": "8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/930236/000093023626000024/a2026q2earningsrelease.htm"
+ },
+ "docKind": "",
+ "savedAt": "2026-12-31T23:50:58.746Z",
+ "result": {
+  "revenue": "本期營業收入為 4.46 億美元。",
+  "eps": "本期每股盈餘（EPS）為 -0.39 美元，呈虧損狀態。",
+  "margins": "毛利率與營業利益率官方均未提供。本期淨利率為 -10.3%，顯示公司整體營運處於淨虧損狀態。",
+  "fcf": "未提供",
+  "capex": "未提供",
+  "guidance": "公司未於本次資料提供對下一季或全年的官方財測。",
+  "outlook": "根據官方資料，本期營業收入為 4.46 億美元，本期淨利為虧損 0.46 億美元，淨利率為 -10.3%。整體營運受到投資組合評價變動與市場波動影響，盈利能力面臨挑戰。",
+  "highlights": "• Sequoia Mortgage Banking 業務於第二季鎖定 56 億美元貸款，出售增益率達 92 個基點。<br>• 房貸銀行業務（Mortgage Banking）部門 GAAP 淨收益達 4,010 萬美元，較上一季成長 9%。<br>• AI 自動化推動效率提升，2026 年倡議帶來的年化時間節省增加至約 23,600 小時。",
+  "concerns": "• 本期淨利為 -0.46 億美元，每股盈餘為 -0.39 美元，營運仍呈虧損。<br>• 本期淨利率為 -10.3%，反映經營獲利水準承壓。<br>• Legacy Investments 部門第二季 GAAP 淨虧損擴大至 2,330 萬美元（前一季為虧損 1,310 萬美元）。",
+  "risks": "• 本期淨利虧損 0.46 億美元且淨利率為 -10.3%，顯示投資組合評價變動對盈餘帶來負面影響與資產減值風險。<br>• 截至 2026 年 6 月 30 日，追索權債務（Recourse debt）高達 45 億美元，追索權槓桿倍數達 5.0 倍，財務槓桿負擔偏高。",
+  "keyPoints": "• 本期營業收入為 4.46 億美元，本期淨利為 -0.46 億美元（淨利率 -10.3%）。<br>• 每股盈餘（EPS）為 -0.39 美元。<br>• 截至 2026 年 6 月 30 日，未受限現金與現金等價物為 1.92 億美元，追索權債務為 45 億美元。",
+  "guidanceOfficial": "公司未於本次資料提供財測。",
+  "segments": "• Sequoia Mortgage Banking（GAAP 淨收益）：3,160 萬美元（前一季為 3,780 萬美元）<br>• Aspire Mortgage Banking（GAAP 淨收益）：730 萬美元（前一季為 230 萬美元）<br>• CoreVest Mortgage Banking（GAAP 淨收益）：120 萬美元（前一季為 -340 萬美元）<br>• Total Mortgage Banking Platforms（GAAP 淨收益）：4,010 萬美元（前一季為 3,670 萬美元）<br>• Redwood Investments（GAAP 淨收益）：70 萬美元（前一季為 -800 萬美元）<br>• Legacy Investments（GAAP 淨損）：-2,330 萬美元（前一季為 -1,310 萬美元）<br>• Corporate/Other（GAAP 淨損）：-2,040 萬美元（前一季為 -2,290 萬美元）"
+ }
+}
