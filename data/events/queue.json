@@ -1,93 +1,13 @@
 {
- "generatedAt": "2027-01-01T17:31:43.337Z",
+ "generatedAt": "2027-01-01T23:46:38.411Z",
  "lookbackDays": 3,
  "counts": {
-  "high": 21,
+  "high": 13,
   "medium": 413,
-  "low": 1969,
+  "low": 1977,
   "total": 2403
  },
  "queue": [
-  {
-   "market": "tw",
-   "symbol": "6585",
-   "name": "鼎基",
-   "reasons": [
-    "上市重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151231",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "2884",
-   "name": "玉山金",
-   "reasons": [
-    "上市重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151231",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "1529",
-   "name": "樂事綠能",
-   "reasons": [
-    "上市重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151231",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "6541",
-   "name": "泰福-KY",
-   "reasons": [
-    "上市重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151231",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "2881",
-   "name": "富邦金",
-   "reasons": [
-    "上市重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151231",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "3167",
-   "name": "大量",
-   "reasons": [
-    "上市重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151231",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "2454",
-   "name": "聯發科",
-   "reasons": [
-    "上市重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151231",
-   "priority": "HIGH"
-  },
-  {
-   "market": "tw",
-   "symbol": "6281",
-   "name": "全國電",
-   "reasons": [
-    "上市重大訊息：法說會/財報"
-   ],
-   "eventDate": "1151231",
-   "priority": "HIGH"
-  },
   {
    "market": "tw",
    "symbol": "6870",
@@ -5353,6 +5273,14 @@
   },
   {
    "market": "tw",
+   "symbol": "1529",
+   "name": "樂事綠能",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "1530",
    "name": "亞崴",
    "reason": "站上尚無此公司資料",
@@ -7577,6 +7505,14 @@
   },
   {
    "market": "tw",
+   "symbol": "2454",
+   "name": "聯發科",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "2455",
    "name": "全新",
    "reason": "站上尚無此公司資料",
@@ -8665,6 +8601,14 @@
   },
   {
    "market": "tw",
+   "symbol": "2881",
+   "name": "富邦金",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "2882",
    "name": "國泰金",
    "reason": "站上尚無此公司資料",
@@ -8675,6 +8619,14 @@
    "market": "tw",
    "symbol": "2883",
    "name": "凱基金",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "2884",
+   "name": "玉山金",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -9635,6 +9587,14 @@
    "market": "tw",
    "symbol": "3164",
    "name": "景岳",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "3167",
+   "name": "大量",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
@@ -15393,6 +15353,14 @@
   },
   {
    "market": "tw",
+   "symbol": "6281",
+   "name": "全國電",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "6282",
    "name": "康舒",
    "reason": "站上尚無此公司資料",
@@ -15961,6 +15929,14 @@
   },
   {
    "market": "tw",
+   "symbol": "6541",
+   "name": "泰福-KY",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
    "symbol": "6542",
    "name": "隆中",
    "reason": "站上尚無此公司資料",
@@ -16131,6 +16107,14 @@
    "market": "tw",
    "symbol": "6584",
    "name": "南俊國際",
+   "reason": "站上尚無此公司資料",
+   "officialQuarter": "2026 第3季",
+   "priority": "LOW"
+  },
+  {
+   "market": "tw",
+   "symbol": "6585",
+   "name": "鼎基",
    "reason": "站上尚無此公司資料",
    "officialQuarter": "2026 第3季",
    "priority": "LOW"
